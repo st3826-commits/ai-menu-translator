@@ -1,0 +1,34 @@
+[
+  {
+    "Health": "healthy",
+    "Image": "menumate-project:verified",
+    "Name": "menumate-final-api-1",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 8000,
+        "PublishedPort": 8010,
+        "Protocol": "tcp"
+      }
+    ],
+    "Service": "api",
+    "State": "running",
+    "Status": "Up 3 minutes (healthy)"
+  },
+  {
+    "Health": "healthy",
+    "Image": "menumate-project:verified",
+    "Name": "menumate-final-frontend-1",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 8501,
+        "PublishedPort": 8510,
+        "Protocol": "tcp"
+      }
+    ],
+    "Service": "frontend",
+    "State": "running",
+    "Status": "Up 3 minutes (healthy)"
+  }
+]

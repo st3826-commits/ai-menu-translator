@@ -1,0 +1,65 @@
+{
+  "baseline": {
+    "menu_id": "10",
+    "target_language": "Simplified Chinese",
+    "translated_entries": 30,
+    "recommendations": 3,
+    "status": "ok",
+    "original_fields_preserved": true
+  },
+  "budget": {
+    "menu_id": "10",
+    "limit": "3.30",
+    "currency": "GBP",
+    "translated_entries": 30,
+    "recommendations": [
+      {
+        "name": "Espresso",
+        "price": "2.9"
+      },
+      {
+        "name": "Long Black",
+        "price": "3.3"
+      },
+      {
+        "name": "Macchiato",
+        "price": "3.25"
+      }
+    ],
+    "status": "ok"
+  },
+  "allergen": {
+    "menu_id": "10",
+    "restriction": "peanut",
+    "translated_entries": 30,
+    "recommendations": 0,
+    "status": "allergens_unverified"
+  },
+  "image_upload": {
+    "source_language": "Chinese",
+    "target_language": "English",
+    "extracted_entries": 87,
+    "recommendations": 3,
+    "status": "ok",
+    "note": "Flow completed. Some names and serving units need correction; extraction accuracy was not measured."
+  },
+  "no_match_page": {
+    "message_displayed": true,
+    "translations_available": true,
+    "note": "Confirmed in a screenshot. Input settings were not visible, so this is not a record of specific request parameters."
+  },
+  "integrated_http": {
+    "http://127.0.0.1:8010/health": 200,
+    "http://127.0.0.1:8510/_stcore/health": 200,
+    "/": 200,
+    "/docs": 200,
+    "/menus": 200,
+    "/menus/10": 200,
+    "/openapi.json": 200,
+    "/embedding?word=love": 200,
+    "POST /assist live Gemini": 200,
+    "live_dish_count": 30,
+    "live_recommendation_status": "ok",
+    "live_recommendation_count": 3
+  }
+}

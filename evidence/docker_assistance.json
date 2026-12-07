@@ -1,0 +1,87 @@
+{
+  "menu_id": "menu",
+  "language": "en",
+  "target_language": "Spanish",
+  "dishes": [
+    {
+      "dish_name": "Tomato Soup",
+      "description": "Vegetarian. Tomato and basil.",
+      "price": "6.00",
+      "currency": "USD",
+      "dish_id": "d1",
+      "translated_name": "Sopa de tomate",
+      "translated_description": "Vegetariana. Tomate y albahaca.",
+      "general_explanation": "La sopa de tomate es un plato cl\u00e1sico hecho t\u00edpicamente con tomates, caldo y hierbas como la albahaca, a menudo cocinado a fuego lento y mezclado hasta que quede suave.",
+      "ingredients_verified": false,
+      "allergens_verified": false
+    },
+    {
+      "dish_name": "Grilled Chicken",
+      "description": "Chicken with rice. Not spicy.",
+      "price": "12.00",
+      "currency": "USD",
+      "dish_id": "d2",
+      "translated_name": "Pollo a la parrilla",
+      "translated_description": "Pollo con arroz. No picante.",
+      "general_explanation": "El pollo a la parrilla consiste en carne de pollo cocinada sobre una fuente de calor directo, com\u00fanmente servida con guarniciones como arroz.",
+      "ingredients_verified": false,
+      "allergens_verified": false
+    },
+    {
+      "dish_name": "Mushroom Pasta",
+      "description": "Vegetarian pasta. Contains milk.",
+      "price": "10.00",
+      "currency": "USD",
+      "dish_id": "d3",
+      "translated_name": "Pasta con champi\u00f1ones",
+      "translated_description": "Pasta vegetariana. Contiene leche.",
+      "general_explanation": "La pasta con champi\u00f1ones combina pasta con setas salteadas, a menudo en una salsa a base de crema o queso, conteniendo productos l\u00e1cteos.",
+      "ingredients_verified": false,
+      "allergens_verified": false
+    },
+    {
+      "dish_name": "Chili Tofu",
+      "description": "Spicy tofu with vegetables.",
+      "price": "9.00",
+      "currency": "USD",
+      "dish_id": "d4",
+      "translated_name": "Tof\u00fa con chile",
+      "translated_description": "Tof\u00fa picante con verduras.",
+      "general_explanation": "El tof\u00fa con chile es un plato de inspiraci\u00f3n asi\u00e1tica que presenta cubos de tof\u00fa y verduras salteadas en una salsa picante a base de chile.",
+      "ingredients_verified": false,
+      "allergens_verified": false
+    }
+  ],
+  "recommendations": [
+    {
+      "dish_name": "Tomato Soup",
+      "description": "Vegetarian. Tomato and basil.",
+      "price": "6.00",
+      "currency": "USD",
+      "dish_id": "d1",
+      "reason": "Un plato adecuado disponible en el men\u00fa.",
+      "menu_evidence": "Vegetarian. Tomato and basil."
+    },
+    {
+      "dish_name": "Grilled Chicken",
+      "description": "Chicken with rice. Not spicy.",
+      "price": "12.00",
+      "currency": "USD",
+      "dish_id": "d2",
+      "reason": "Un plato adecuado disponible en el men\u00fa.",
+      "menu_evidence": "Chicken with rice. Not spicy."
+    },
+    {
+      "dish_name": "Mushroom Pasta",
+      "description": "Vegetarian pasta. Contains milk.",
+      "price": "10.00",
+      "currency": "USD",
+      "dish_id": "d3",
+      "reason": "Un plato adecuado disponible en el men\u00fa.",
+      "menu_evidence": "Vegetarian pasta. Contains milk."
+    }
+  ],
+  "status": "ok",
+  "allergen_status": "unverified",
+  "allergen_notice": "Check ingredients and cross-contact with the restaurant."
+}

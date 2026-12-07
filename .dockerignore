@@ -1,0 +1,20 @@
+.venv/
+.git/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+.env
+/data/
+
+.env.*
+!.env.example
+*.ipynb
+assignment3_results/
+evidence/
+.gitignore
+
+member 4/
+streamlit_app_original.py
+streamlit_app_v2_backup.py
+.Rhistory

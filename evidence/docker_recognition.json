@@ -1,0 +1,30 @@
+{
+  "menu_id": "menu",
+  "language": "en",
+  "dishes": [
+    {
+      "dish_name": "Tomato Soup",
+      "description": "Vegetarian. Tomato and basil.",
+      "price": "6.00",
+      "currency": "USD"
+    },
+    {
+      "dish_name": "Grilled Chicken",
+      "description": "Chicken with rice. Not spicy.",
+      "price": "12.00",
+      "currency": "USD"
+    },
+    {
+      "dish_name": "Mushroom Pasta",
+      "description": "Vegetarian pasta. Contains milk.",
+      "price": "10.00",
+      "currency": "USD"
+    },
+    {
+      "dish_name": "Chili Tofu",
+      "description": "Spicy tofu with vegetables.",
+      "price": "9.00",
+      "currency": "USD"
+    }
+  ]
+}

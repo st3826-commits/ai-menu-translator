@@ -1,0 +1,13 @@
+Docker deployment: PASSED
+
+Image build: successful.
+API and frontend containers: running and healthy.
+Automated tests inside the API container: 30 passed.
+Live POST /recognize: HTTP 200; four test dishes, prices and currencies matched the test image.
+Live POST /assist: HTTP 200; Spanish translations and recommendations returned.
+Budget test: all recommendations at or below GBP 3.30.
+MenuMate page: opened at port 8510 and loaded sample menu 10 through the API.
+Credentials: provided at runtime; .env is not included in the image or delivery package.
+
+Test environment: Docker Desktop, Linux ARM64 containers on macOS Apple Silicon.
+Repeat the documented commands on the instructor's machine; that machine has not been directly tested.

@@ -1,0 +1,103 @@
+{
+  "timestamp_utc": "2026-12-07T03:02:28.069365+00:00",
+  "checks": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8010/health",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8510/_stcore/health",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8010/docs",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8010/openapi.json",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8010/menus",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8010/menus/10",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:8010/menus/unknown",
+      "expected_status": 404,
+      "actual_status": 404
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:8010/recognize",
+      "expected_status": 415,
+      "actual_status": 415
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:8010/assist",
+      "expected_status": 422,
+      "actual_status": 422
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:8010/recognize",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:8010/assist",
+      "expected_status": 200,
+      "actual_status": 200
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:8010/assist",
+      "expected_status": 200,
+      "actual_status": 200
+    }
+  ],
+  "live_calls": true,
+  "recognized_dishes": 4,
+  "translated_dishes": 4,
+  "recommendations": 3,
+  "budget_recommendations": 3,
+  "result": "passed",
+  "fixture_check": {
+    "source": "Synthetic test image created for deployment testing; not a training dataset.",
+    "expected_dishes": 4,
+    "actual_dishes": 4,
+    "names_prices_and_currencies_match": true
+  },
+  "environment": {
+    "docker_engine": "29.5.3",
+    "image": "menumate-project:verified",
+    "image_id": "sha256:20d22ff46a17ba826fa2ae17cdb94e78a347d235e3dc5aca3e837af047d43902",
+    "container_os": "linux",
+    "container_architecture": "arm64",
+    "host": "macOS on Apple Silicon",
+    "scope": "Verified on this computer. Instructor machine not directly tested."
+  },
+  "credential_check": {
+    "dotenv_file_in_image": false,
+    "key_supplied_at_runtime": true,
+    "key_in_deliverable": false
+  }
+}

@@ -1,0 +1,15 @@
+Automated test result
+
+30 tests passed. No failures or errors.
+Run time: 10.798 seconds.
+Python: 3.11.
+
+Checks:
+- Menu API: 12 tests
+- Translation: 5 tests
+- Page flow: 5 tests
+- Provider client: 2 tests
+- Existing course endpoints: 6 tests
+
+Menu tests use sample model replies. Course tests use saved model files.
+No live Gemini requests were made during this test run.
